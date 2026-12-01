@@ -10,4 +10,6 @@ An adorable little Papillon, she always does a good job!
 
 ## 🐤 [Codex & Quack](codex-and-quack/)
 
+<img width="288" alt="Blue Codex pet blinking with a yellow rubber duck tucked under one arm" src="codex-and-quack/idle.gif" />
+
 The little blue Codex companion with a yellow rubber duck for debugging company.
