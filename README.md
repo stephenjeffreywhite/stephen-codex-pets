@@ -8,3 +8,6 @@ These are pets that I generated for Codex.
 
 An adorable little Papillon, she always does a good job!
 
+## 🐤 [Codex & Quack](codex-and-quack/)
+
+The little blue Codex companion with a yellow rubber duck for debugging company.

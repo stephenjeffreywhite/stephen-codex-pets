@@ -1,0 +1,7 @@
+{
+  "id": "codex-and-quack",
+  "displayName": "Codex & Quack",
+  "description": "The little blue Codex companion with a yellow rubber duck for debugging company.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp"
+}
